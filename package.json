@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "json-serve database.json"
+  },
+
+  "dependencies": {
+    "json": "^11.0.0",
+    "serve": "^14.2.5"
+  }
+}

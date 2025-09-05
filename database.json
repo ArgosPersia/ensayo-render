@@ -1,0 +1,28 @@
+{
+    "usuarios": [
+        { "id": 1, "nombre": "Ana Torres", "correo": "ana.torres@email.com", "contraseña": "ana123" },
+        { "id": 2, "nombre": "Luis Gómez", "correo": "luis.gomez@email.com", "contraseña": "luis456" },
+        { "id": 3, "nombre": "María Ruiz", "correo": "maria.ruiz@email.com", "contraseña": "maria789" },
+        { "id": 4, "nombre": "Carlos Pérez", "correo": "carlos.perez@email.com", "contraseña": "carlos321" },
+        { "id": 5, "nombre": "Sofía Díaz", "correo": "sofia.diaz@email.com", "contraseña": "sofia654" },
+        { "id": 6, "nombre": "Jorge Castillo", "correo": "jorge.castillo@email.com", "contraseña": "jorge987" },
+        { "id": 7, "nombre": "Lucía Herrera", "correo": "lucia.herrera@email.com", "contraseña": "lucia111" },
+        { "id": 8, "nombre": "Miguel Rojas", "correo": "miguel.rojas@email.com", "contraseña": "miguel222" },
+        { "id": 9, "nombre": "Paula Vargas", "correo": "paula.vargas@email.com", "contraseña": "paula333" },
+        { "id": 10, "nombre": "Andrés Molina", "correo": "andres.molina@email.com", "contraseña": "andres444" }
+    ],
+    "productos": [
+        { "id": 1, "nombre": "Laptop", "precio": 2500, "cantidad": 10 },
+        { "id": 2, "nombre": "Mouse", "precio": 150, "cantidad": 50 },
+        { "id": 3, "nombre": "Teclado", "precio": 300, "cantidad": 30 },
+        { "id": 4, "nombre": "Monitor", "precio": 1200, "cantidad": 15 },
+        { "id": 5, "nombre": "Impresora", "precio": 800, "cantidad": 8 }
+    ],
+    "clientes": [
+        { "id": 1, "telefono": "3124567890", "nombre": "Juan Martínez", "direccion": "Calle 10 #23-45", "barrio": "Centro", "ciudad": "Bogotá" },
+        { "id": 2, "telefono": "3209876543", "nombre": "Laura Sánchez", "direccion": "Carrera 15 #34-56", "barrio": "Chapinero", "ciudad": "Bogotá" },
+        { "id": 3, "telefono": "3001234567", "nombre": "Pedro Ramírez", "direccion": "Avenida 68 #12-34", "barrio": "Kennedy", "ciudad": "Bogotá" },
+        { "id": 4, "telefono": "3112345678", "nombre": "Sandra López", "direccion": "Calle 80 #45-67", "barrio": "Suba", "ciudad": "Bogotá" },
+        { "id": 5, "telefono": "3139876543", "nombre": "Ricardo Torres", "direccion": "Carrera 7 #89-12", "barrio": "Usaquén", "ciudad": "Bogotá" }
+    ]
+    }
